@@ -1,0 +1,17 @@
+@media print {
+  @page { size: landscape; margin: 12mm; }
+  body.printing-certificate * { visibility: hidden !important; }
+  body.printing-certificate .certificate-print, body.printing-certificate .certificate-print * { visibility: visible !important; }
+  body.printing-certificate .certificate-print { position: absolute; inset: 0; width: 100%; }
+  body.printing-certificate .no-print { display: none !important; }
+}
+.certificate-print { background: #fff; color: #172554; padding: 22px; margin: 12px 0; }
+.certificate-border { border: 8px double #b58b36; padding: 34px 24px; text-align: center; min-height: 390px; display:flex; flex-direction:column; justify-content:center; }
+.certificate-brand { letter-spacing: .28em; font-weight: 800; color:#315c9b; }
+.certificate-kicker { letter-spacing:.18em; font-size:12px; }
+.certificate-border h1 { font-size:32px; margin:14px 0; }
+.certificate-border h2 { font-family: Georgia,serif; font-size:30px; color:#9a7225; margin:8px 0; }
+.certificate-border h3 { font-size:22px; margin:8px 0; }
+.certificate-small { color:#475569; }
+.certificate-code { font-size:11px; margin-top:18px; }
+.certificate-signature { margin-top:16px; font-weight:700; }
